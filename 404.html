@@ -3,6 +3,14 @@ layout: default
 permalink: /404.html
 ---
 
+<script>
+  // Old edition URLs (before the repos were renamed) -> new ones, keeping the rest of the path.
+  (function () {
+    var m = {"/2024-25-genai-course": "/2024", "/2025-genai-course": "/2025", "/2026-genai-course": "/2026"};
+    for (var k in m) if (location.pathname.indexOf(k) === 0) location.replace(m[k] + location.pathname.slice(k.length) + location.search + location.hash);
+  })();
+</script>
+
 <style type="text/css" media="screen">
   .error-container {
     margin: 60px auto;

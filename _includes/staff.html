@@ -63,4 +63,13 @@
     </div>
   </section>
   {% endif %}
+  {% if site.data.staff.TAHistory.size > 0 %}
+  <section class="staff-section">
+    <h2 class="staff-section-title">Teaching Assistants</h2>
+    <ul>
+      {% for e in site.data.staff.TAHistory %}<li><strong>{{ e.edition }}</strong>: {{ e.names }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 </div>
